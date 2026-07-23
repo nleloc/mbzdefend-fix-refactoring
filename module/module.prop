@@ -1,0 +1,7 @@
+id=zdefend-fix
+name=MB ZDefend-Bypass Refactoring
+version=v1.0-refac
+versionCode=100
+author=cuynu, xx, @nleloc
+description=Bypass "Rooted device or JAILBROKEN" screen for MBCP App. This doesn't bypass VTAP screen, you have to fix it yourself.
+updateJson=https://raw.githubusercontent.com/nleloc/mbzdefend-fix-refactoring/refs/heads/main/update.json

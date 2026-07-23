@@ -1,7 +1,0 @@
-id=zdefend-fix
-name=MB ZDefend Bypass
-version=v4.4-mb
-versionCode=44
-author=cuynu, xfirstnamelastname
-description=Bypass "Rooted device or JAILBROKEN" screen for MBCP App by trick the app detection libraries. \nNOTE : This does not bypass V-Key (VTAP) screen, you have to fix it if you are using Magisk (or original KernelSU).
-updateJson=https://git.disroot.org/cuynu/mbzdefend-fix/raw/branch/main/module_new/remoteupdate.json

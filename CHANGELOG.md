@@ -1,11 +1,22 @@
-# MBZDefend-Fix by Cuynu
+# MBZDefend-Fix by Cuynu Refactored by nleloc
 Bypass MB Bank zimperium root/hook detection (does not bypass VTAP V-Key root detection)
 
-Main repository : [Disroot Forgejo](https://git.disroot.org/mbcp/mbzdefend-fix/)
+Original repository : [Disroot Forgejo](https://git.disroot.org/mbcp/mbzdefend-fix/)
+Refactored repository: [Github](https://github.com/nleloc/mbzdefend-fix-refactoring)
 
 * As of v3.1-mb+, MBCP is required due to MB limitations from original app.
+* THIS IS A PERSONAL FORK, I MAY NOT UPDATE IT AS FAST AS ORIGINAL PROJECT
 
 ## Changelogs :
+
+- v1.0-refac
+refactor: full module
+use one 'rm' / less 'su' command to reduce overhead
+change module directory in repo
+fix bugs
+host: now support both bindhost and auto disable magisk's systemless host in one module
+use MODPATH instead of unzip-ing module a bunch of time
+take a look at my commit, im too lazy to write what i've refactor here
 
 - v4.4-mb
 ```
